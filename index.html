@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart String Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header with icon -->
+        <div class="header">
+            <img src="https://cdn-icons-png.flaticon.com/512/747/747376.png" alt="Analyzer Icon" class="title-icon">
+            <h1>Smart String Analyzer</h1>
+        </div>
+        <p class="subtitle">Analyze your text instantly — characters, words, palindrome, and frequency.</p>
+
+        <!-- Textarea with overlay -->
+        <div class="textarea-wrapper">
+            <pre id="highlightedText"></pre>
+            <textarea id="textInput" spellcheck="false" autocomplete="off" autocorrect="off"
+                autocapitalize="off" inputmode="none" aria-label="Type or paste your text here..."
+                class="editable-input"></textarea>
+        </div>
+
+        <!-- Results -->
+        <div class="results">
+            <div class="result-item">
+                <span>Character Count:</span> <span id="charCount">0</span>
+            </div>
+            <div class="result-item">
+                <span>Word Count:</span> <span id="wordCount">0</span>
+            </div>
+            <div class="result-item">
+                <span>Palindrome:</span> <span id="palindrome">No</span>
+            </div>
+            <div class="result-item">
+                <span>Top Characters:</span> <span id="mostFreqChar">N/A</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Load JS at the end so DOM is ready -->
+    <script src="script.js"></script>
+</body>
+
+</html>
